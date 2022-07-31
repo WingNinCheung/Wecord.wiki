@@ -1,19 +1,22 @@
 ## Splash
 * /
 
-## LoginPage
-* /login
-
-## SignupPage
-* /signup
+## Public Server Page
+* /publicservers
 
 ## HomePage
-* /channel/home
+* /home
 
-## Private channel
-* /channel/home/:channelId
+## User Profile Page
+* /users/:userId
 
-## Channel
-* /channel/:serverId/:channelId
+## Create Server Page
+* /create-server
+
+## Create Channel Page
+* /:serverId/channels/create
+
+## Friends Page
+* /friends
 
 
